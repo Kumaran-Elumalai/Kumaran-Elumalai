@@ -1,4 +1,4 @@
- 
+
 <table>
   <tr>
     <td width="45%" align="center">
@@ -75,7 +75,12 @@ me = Kumaran()
 
 ```
 
+## 🔭 Currently Working On
+- **Agentic Workflows:** Designing multi-step tool-calling agents with reliable evaluation loops.
+- **MLOps & Production:** Packaging inference APIs with Docker and CI/CD pipelines.
+
 ## 💻 Tech Stack
+
 
 <table>
   <tr>
@@ -225,6 +230,7 @@ me = Kumaran()
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Kumaran-Elumalai&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 -->
+
 ---
 ![Profile Views](https://komarev.com/ghpvc/?username=Kumaran-Elumalai&color=blue&style=flat)
 
