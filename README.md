@@ -170,7 +170,7 @@ me = Kumaran()
   </a>
 </p>
 
-<h2>📊 GitHub Activity</h2>
+<!-- <h2>📊 GitHub Activity</h2>
 
 <p align="center">
   <img 
@@ -184,6 +184,26 @@ me = Kumaran()
     src="https://nirzak-streak-stats.vercel.app/?user=Kumaran-Elumalai&theme=dark&hide_border=true"
     width="80%"
   />
+</p> -->
+
+<h2>📊 GitHub Activity</h2>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Kumaran-Elumalai&theme=github-dark&hide_border=true&area=true"
+    alt="GitHub Activity Graph"
+    width="95%"
+  />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Kumaran-Elumalai">
+    <img
+      src="https://streak-stats.demolab.com/?user=Kumaran-Elumalai&theme=dark&hide_border=true"
+      alt="GitHub Streak Stats"
+      width="80%"
+    />
+  </a>
 </p>
 
 
